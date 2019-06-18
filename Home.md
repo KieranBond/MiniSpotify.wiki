@@ -1,10 +1,14 @@
-Welcome to the MiniSpotify wiki!
+# **MiniSpotify**
 
 This isn't a project that is going to have much documentation, as it should be very minimalistic.
 
+I'll make sure to upload some design sketches in the near future.
+
+---
 This project is being used to fulfill a few things for me;
 
 * A chance to use some REST API's (Spotify).
+  * Also a chance to wrap my head around them alongside OAuth.
 
 * A chance to learn usage of WPF. 
 
