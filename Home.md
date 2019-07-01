@@ -4,6 +4,8 @@ This isn't a project that is going to have much documentation, as it should be v
 
 UI (including mockup) by: [Jamie Laurence](https://github.com/BANGitsJIM)
 
+![Mockup](MiniSpotify/MiniSpotify/Assets/Design/Miniplayer-tech-spec.png)
+
 ---
 This project is being used to fulfill a few things for me;
 
