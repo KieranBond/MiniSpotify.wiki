@@ -2,7 +2,7 @@
 
 This isn't a project that is going to have much documentation, as it should be very minimalistic.
 
-I'll make sure to upload some design sketches in the near future.
+UI (including mockup) by: [Jamie Laurence](https://github.com/BANGitsJIM)
 
 ---
 This project is being used to fulfill a few things for me;
